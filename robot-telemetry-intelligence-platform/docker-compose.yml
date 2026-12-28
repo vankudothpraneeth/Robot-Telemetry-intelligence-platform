@@ -1,0 +1,8 @@
+services:
+  telemetry-platform:
+    build: .
+    image: robot-telemetry-intelligence-platform:latest
+    container_name: robot-telemetry-intelligence-platform
+    ports:
+      - "8501:8501"
+    restart: unless-stopped

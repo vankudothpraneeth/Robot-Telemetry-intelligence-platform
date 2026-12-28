@@ -1,0 +1,10 @@
+# Core requirements — lightweight, no GPU / ROS 2 needed. Python 3.11+
+streamlit>=1.37,<2.0
+pandas>=2.2,<3.0
+numpy>=1.26,<3.0
+plotly>=5.24,<7.0
+duckdb>=1.0,<2.0
+
+# The optional ROS 2 adapter (src/ros2_adapter.py) needs a real ROS 2
+# installation (rclpy) from your ROS distro — it is intentionally not a
+# pip dependency here, and the dashboard/simulator never import it.
